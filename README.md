@@ -1,6 +1,6 @@
 # ProgettAI Commerce
 
-Version 1.1.126
+Version 1.1.128
 
 Discover ProgettAI business projects and shop their catalogs and carts through natural conversation. Learn more and set up: https://progettai.ai/crew
 
